@@ -1,5 +1,5 @@
 #### **General Documentation**
-   - [Home]()
+   - [Home](https://github.com/COS301-SE-2023/WriteToPdf/wiki)
    - [Readme and Setup]()
    - [Business Analysis]()
    - [Architecture]()
