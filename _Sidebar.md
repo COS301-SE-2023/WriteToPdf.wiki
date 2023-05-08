@@ -1,4 +1,4 @@
-#Demo Headings Below - Will be completed as time progresses
+## Demo Headings Below - Will be completed as time progresses
 #### **General Documentation**
    - [Home](https://github.com/COS301-SE-2023/WriteToPdf/wiki)
    - [Readme and Setup]()
