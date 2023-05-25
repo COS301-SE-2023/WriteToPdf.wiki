@@ -8,10 +8,10 @@ IUser {
  root_ref : Folder // pointer to the root of this user's directory of projects
 }
 ```
-## 2. Project
+## 2. Markdown file
 Contains the markdown file as well as associated assets for the project.
 ```
-IProject {
+IMarkdown {
  name : string // the name of the project
  last_modified : Timestamp // the timestamp of the most recent modification to this project
  size : number // the size in kilobytes of this project
