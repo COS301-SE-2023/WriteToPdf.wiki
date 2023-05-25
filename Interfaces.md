@@ -15,7 +15,7 @@ IMarkdown {
  name : string // the name of the project
  last_modified : Timestamp // the timestamp of the most recent modification to this project
  size : number // the size in kilobytes of this project
- assets : Asset[] // a collection of assets related to this project
+ assets : Asset[] // a collection of assets related to this file
 }
 ```
 
@@ -27,6 +27,7 @@ IFolder {
  last_modified : Timestamp // the timestamp of the most recent modification to this folder
  md_children : Markdown[] // an array of markdown files stored in this folder
  subdirectories : Folder[] // an array of sub-folders stored as part of this folder
+ assets : Asset[] // a collection of assets related to this folder
 }
 ```
 ## 4. Asset
