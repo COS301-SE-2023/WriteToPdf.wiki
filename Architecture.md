@@ -1,15 +1,15 @@
-## Architectural design strategy
+## Design strategy
 Placeholder
 
-## Architectural strategies
+## Strategies
 Placeholder
 
-## Architectural requirements
+## Quality requirements
 Placeholder
 
-## Architectural design patterns
+## Design patterns
 Placeholder
 
-## Architectural constraints
+## Constraints
 Placeholder
 
