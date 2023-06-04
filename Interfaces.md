@@ -5,7 +5,7 @@ export interface IUser {
  user_id : integer // unique generated user id
  email : string // the email/username belonging to this user
  password : string // the password belonging to this user
- root_id : integer // pointer to the root of this user's directory of projects
+ root_id : integer // id of the user's root folder
 }
 ```
 
