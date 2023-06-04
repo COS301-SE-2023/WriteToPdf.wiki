@@ -2,7 +2,7 @@
 
 ```typescript
 export interface IUser {
- username : string // the username belonging to this user
+ email : string // the email/username belonging to this user
  password : string // the password belonging to this user
  root_ref : IFolder // pointer to the root of this user's directory of projects
 }
