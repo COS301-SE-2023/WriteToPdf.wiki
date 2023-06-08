@@ -8,12 +8,34 @@ Placeholder
 Placeholder
 
 ## Angular
-Placeholder
+### File Structure
+`├── app-initialization.module.ts  
+├── app-routing.module.ts  
+├── app.component.html  
+├── app.component.scss  
+├── app.component.spec.ts  
+├── app.component.ts  
+├── app.config.ts  
+├── app.constant.ts  
+├── app.module.ts  
+├── core  
+├── features  
+├── layout  
+├── shared  
+├── styles  
+└── views  `
+### Naming conventions
+### Formatting
+
 
 ## Nest
-Placeholder
+### File Structure
+### Naming Conventions
+### Formatting
 
 ## MariaDB
-Placeholder
+### File Structure
+### Naming Conventions
+### SQL
 
 
