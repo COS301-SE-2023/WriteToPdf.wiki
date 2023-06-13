@@ -1,8 +1,33 @@
 ## Design strategy
-Placeholder
+The design strategy we will be following is generating test cases. This means that we will be employing test driven development throughout the life cycle of our project. This is done to ensure that all components of the system are always working as intended.  
 
 ## Strategies
-Placeholder
+### Component
+Our frontend is designed with a component based architecture, such that different components can be reused in different places to reduce repetition of code and improve the uniformity of the program. This ties into the structural style and the test driven architecture by having each component be testable in isolation.  
+![Component](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/9516d542-0476-417b-90d0-faea493e9880)
+
+### Client - server
+Our system is designed as a client - server architecture, with the frontend acting as a client that requests data from the server and the backend being the server providing content to multiple clients. This is done to separate the frontend and backend components and have the two function independently of each other which makes testing of a single component easier thanks to loose coupling.  
+![Client server](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/73434f78-4927-4274-a611-559899cd9318)
+
+### REST
+The client will communicate with the server via RESTful API calls which fall under the data flow style. This stateless method of communication reduces the load on the server and adds to the scalability of the application.  
+![REST](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/46efa75d-caac-4c79-a1ca-bd58aab90f95)
+
+### Pipe - filter
+The pipe-filter pattern falls under the data-flow style, where the conversion of images to markdown will happen in different phases with different processing being performed on the data before it is passed on to the next module.  
+![Pipe filter](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/7f31694a-8748-45d7-83f8-9c8a1c448c70)
+
+### Multi-tiered
+The system is separated into 4 layers: presentation layer, security layer, logic layer and data access layer. These layers impose structure on the system and force a separation of concerns between the different components of the system. The presentation layer will represent the client application, with the security layer acting as the middleman for all communication between the client and server. The server is split up into a logic layer which handles user requests and the data access layer which communicates with the database.  
+![Multi tiered](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/edfcff30-578e-43cf-9b48-ea6b4c697e27)
+
+### Model View Controller (MVC)
+The Angular framework used in the frontend already implements the MVC pattern and so it will be applied throughout the client application. The model in the pattern is implemented using services and data models to perform business logic. The view is represented by templates which provide a basic structure and can be updated dynamically. The controller is represented by the components in the frontend which manage user interactions and update the model and view.  
+![MVC](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/666d3eed-e1d7-4d57-a4b9-9c8240fb6d7b)
+
+### Overall architecture
+![ArchitecturalDiagram](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/7d6f8faf-98df-4caf-a3a5-fc00a16ee37a)
 
 ## Quality requirements
 ### Security
@@ -19,16 +44,13 @@ Placeholder
 ### Availability
 - Uptime: The app should maintain a minimum uptime of 99.9% over a period of one month, allowing for a maximum downtime of 43.2 minutes per month. Availability should be calculated based on a 24/7 service, excluding scheduled maintenance windows.
 
-## Design patterns
-### Client - Server
-The application where the user uploads and edits their image will act as the client, sending the processed image to the server which will then perform the classification of the elements in the image and the conversion from image to pdf. The server will then send the converted document back to the client.  
-
-### Pipe - filter
-The recognition subsystem can be structured as a pipe-filter where each filter performs a different type of processing on the image before sending it through the pipe to the next filter. The different filters include OCR, OCR blanking and element recognition and element classification. OCR blanking entails parts of the image being identified as text, then removing that text from the image so that the element recognition system does not have to waste time classifying text - and can continue classifying other elements such as tables.  
-
-### Layered
-An extra security layer can be added between the client and the server to ensure that all communication between the two parties is secure since sensitive data will be passed between the two.  
-
 ## Constraints
-Placeholder
+### Cost Management
+Since the system uses many AWS services, it is important to monitor and manage these services to ensure that there are no unexpected or exorbitant costs. This affects how the system is deployed, with the frontend, backend, database and AI being hosted separately to ensure we use free services wherever possible.
+
+### Maintainability
+Since the team working on this project is not very large, it is important that the system is split up into components or modules wherever possible. This is done to streamline maintenance of the system by making each component easily understandable by someone other than the creator of that component.
+
+### Security
+Since possibly sensitive information such as images from the client as well as the contents of documents together with user information will be handled by the system, the architecture must allow for secure communication and storage of data. This is why RESTful API calls are used in conjunction with an extra security layer in the form of end to end encryption between the client and server.
 
