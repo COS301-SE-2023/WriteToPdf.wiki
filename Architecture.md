@@ -52,6 +52,8 @@ The Angular framework used in the frontend already implements the MVC pattern an
 * Environment: The deployed WriteToPdf system.
 * Artefact: User interface (front-end of the WriteToPdf application) as well as the backend that services requests.
 
+A focus on making the system usable from the beginning ensures that the system is not only functioning from a systems engineering standpoint but also from a consumer product standpoint. This is important to consider because an application with an appealing user-experience will be better able to generate revenue to sustain current and future development of the application versus one that frustrates users.
+
 ### Availability
 * Stimulus Source: End users and business stakeholders submitting requests and expecting responses.
 * Stimulus: Request and response packets
@@ -62,6 +64,8 @@ The Angular framework used in the frontend already implements the MVC pattern an
     * Mean time before failure (MTBF) of less than 24 hours.
 * Environment: The deployed WriteToPdf system.
 * Artefact: System architecture and design.
+
+Without a highly reliable and consistently available system, WriteToPdf would be unable to build trust with its users and would, ultimately, fail to generate revenue sufficient to keep the development operation running. 
 
 ### Testability
 * Stimulus Source: Need for verifiable system correctness and safety.
