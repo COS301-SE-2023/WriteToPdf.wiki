@@ -63,6 +63,20 @@ The Angular framework used in the frontend already implements the MVC pattern an
 * Environment: The deployed WriteToPdf system.
 * Artefact: System architecture and design.
 
+### Testability
+* Stimulus Source: Need for verifiable system correctness and safety.
+* Stimulus: Development team needs to conduct:
+    * Unit testing
+    * Integration testing
+    * Regression testing
+* System Response:
+    * Focus on modular design throughout the system.
+    * Focus on creating tests continuously throughout the development process.
+* Statistical Measure of Efficacy:
+    * Test code coverage of greater than, or equal to, 80%.
+* Environment: Non-deployed WriteToPdf system on a local machine.
+* Artefact: A replica of the currently deployed WriteToPdf codebase.
+
 ## Constraints
 ### Cost Management
 Since the system uses many AWS services, it is important to monitor and manage these services to ensure that there are no unexpected or exorbitant costs. This affects how the system is deployed, with the frontend, backend, database and AI being hosted separately to ensure we use free services wherever possible.
