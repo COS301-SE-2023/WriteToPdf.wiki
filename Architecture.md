@@ -42,7 +42,15 @@ The Angular framework used in the frontend already implements the MVC pattern an
 - User Experience: Common user tasks such as scanning and editing should be completed within an average time of 10 seconds or less. User feedback response time should be under 2 seconds for any action performed within the app.
 
 ### Availability
-- Uptime: The app should maintain a minimum uptime of 99.9% over a period of one month, allowing for a maximum downtime of 43.2 minutes per month. Availability should be calculated based on a 24/7 service, excluding scheduled maintenance windows.
+* Stimulus Source: End users and business stakeholders submitting requests and expecting responses.
+* Stimulus: Request and response packets
+* System Response: Provide consistent and reliable access to application’s functionality
+* Statistical Measure of Efficacy:
+    * Uptime: The app should maintain a minimum uptime of 99.9% over a period of one month, allowing for a maximum downtime of 43.2 minutes per month. Availability should be calculated based on a 24/7 service, excluding scheduled maintenance windows.
+    * Mean time to repair (MTTR) of less than five hours.
+    * Mean time before failure (MTBF) of less than 24 hours.
+* Environment: The deployed WriteToPdf system.
+* Artefact: System architecture and design.
 
 ## Constraints
 ### Cost Management
