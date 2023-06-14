@@ -30,13 +30,27 @@ The Angular framework used in the frontend already implements the MVC pattern an
 ![ArchitecturalDiagram](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/7d6f8faf-98df-4caf-a3a5-fc00a16ee37a)
 
 ## Quality requirements
-### Security
-- Data Privacy: The application should implement AES-256 encryption to securely handle user data. User privacy measures should include user authentication and authorization protocols following industry best practices.  
 
-### Functionality
-- Correctness: The application should achieve a minimum accuracy rate of 75% when parsing images, tables, and text from the mobile app into the markdown editor. It should correctly handle various image formats, table structures, and text encodings as defined in the project specifications.  
-- Compatibility: The web app should be compatible with the latest versions of the following browsers: Chrome, Firefox, Safari, and Edge. The mobile app should be compatible with the two most recent versions of iOS and Android operating systems.  
-- Integration: The mobile app and web app should achieve accurate and prompt data synchronisation, with a maximum delay of 10 seconds between data updates on one platform and its availability on the other platform.
+### Maintainability
+* Stimulus Source:
+    * Ever-changing business requirements
+    * Handing over system to be maintained by new developers
+* Stimulus:
+    * Ever-changing team of developers
+    * Changing business requirements prompting system modification
+* System Response:
+    * Well-documented system
+    * Prioritisation of code-simplicity
+    * Prioritisation of code-modularity
+* Statistical Measure of Efficacy:
+    * Code Maintainability Index score of 75 or higher,
+* Environment: The deployed WriteToPdf system.
+* Artefact:
+    * Codebase
+    * Documentation
+    * Configuration files
+
+Developing a system is not only about what the end-user experiences but also what the ever-changing development team experiences while learning and maintaining the codebase. Is there a steep learning curve for new software engineers when they first read the source code, or is it well documented and easy to explain? Maintainability is a key consideration, and requirement, for the development process because it ensures that the application does not depend on a finite number of founding developers, but rather, on a much larger set of developers who can easily understand the inner workings of the system.
 
 ### Usability
 * Stimulus Source: User interaction with the deployed WriteToPdf application.
