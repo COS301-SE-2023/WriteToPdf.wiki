@@ -77,6 +77,8 @@ The Angular framework used in the frontend already implements the MVC pattern an
 * Environment: Non-deployed WriteToPdf system on a local machine.
 * Artefact: A replica of the currently deployed WriteToPdf codebase.
 
+Testability is a critical quality requirement as it mitigates the risk user’s being exposed to system errors that can impact the security of their data and the quality of their user experience. A focus on designing and developing a testable system will ensure that WriteToPdf’s development team can efficiently ensure the safety of the users using and interacting with the system.
+
 ## Constraints
 ### Cost Management
 Since the system uses many AWS services, it is important to monitor and manage these services to ensure that there are no unexpected or exorbitant costs. This affects how the system is deployed, with the frontend, backend, database and AI being hosted separately to ensure we use free services wherever possible.
