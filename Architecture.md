@@ -39,14 +39,25 @@ The Angular framework used in the frontend already implements the MVC pattern an
 - Integration: The mobile app and web app should achieve accurate and prompt data synchronisation, with a maximum delay of 10 seconds between data updates on one platform and its availability on the other platform.
 
 ### Usability
-- User Experience: Common user tasks such as scanning and editing should be completed within an average time of 10 seconds or less. User feedback response time should be under 2 seconds for any action performed within the app.
+* Stimulus Source: User interaction with the deployed WriteToPdf application.
+* Stimulus: User creates, stores, retrieves, edits and shares documents from a WriteToPdf account that they have logged into.
+* System Response:
+   * System:
+       * responds to user requests in a timely manner.
+       * presents information in clear and understandable terms.
+       * provides clear feedback to users.
+* Statistical Measure of Efficacy:
+    * Common user tasks such as scanning and editing should be completed within an average time of 10 seconds or less. User feedback response time should be under 2 seconds for any action performed within the app.
+    * User satisfaction survey scores of greater than 80%.
+* Environment: The deployed WriteToPdf system.
+* Artefact: User interface (front-end of the WriteToPdf application) as well as the backend that services requests.
 
 ### Availability
 * Stimulus Source: End users and business stakeholders submitting requests and expecting responses.
 * Stimulus: Request and response packets
 * System Response: Provide consistent and reliable access to application’s functionality
 * Statistical Measure of Efficacy:
-    * Uptime: The app should maintain a minimum uptime of 99.9% over a period of one month, allowing for a maximum downtime of 43.2 minutes per month. Availability should be calculated based on a 24/7 service, excluding scheduled maintenance windows.
+    * The app should maintain a minimum uptime of 99.9% over a period of one month, allowing for a maximum downtime of 43.2 minutes per month. Availability should be calculated based on a 24/7 service, excluding scheduled maintenance windows.
     * Mean time to repair (MTTR) of less than five hours.
     * Mean time before failure (MTBF) of less than 24 hours.
 * Environment: The deployed WriteToPdf system.
