@@ -31,6 +31,25 @@ The Angular framework used in the frontend already implements the MVC pattern an
 
 ## Quality requirements
 
+### Scalability
+* Stimulus Source: Significant increases in the number of requests and responses to, and from, the WriteToPdf deployed system.
+* Stimulus: Development team needs to conduct:
+    * Database create, read, update and remove operations.
+    * Client requests to the artificial intelligence system.
+    * System responses delivered to the client.
+* System Response:
+    * Efficiently process client requests.
+    * Promptly dispatch responses to clients.
+* Statistical Measure of Efficacy:
+    * Average API response time of less than a second.
+    * Average database latency of less than two seconds.
+* Environment: The deployed WriteToPdf system
+* Artefact:
+    * AWS EC2 server instance.
+    * AWS RDS MariaDB database instance.
+
+From the beginning, the xParadigm developers have considered how the WriteToPdf system will fare under potential increases in traffic to the app. If multiple users from different countries attempt to access the application’s resources concurrently, the system must be able to, seamlessly, service their requests if it hopes to gain a loyal following of users.
+
 ### Maintainability
 * Stimulus Source:
     * Ever-changing business requirements
