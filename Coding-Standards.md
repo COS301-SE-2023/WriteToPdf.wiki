@@ -225,6 +225,25 @@ Merge feature branches into test, then merge test into main which gets deployed.
 
 ## Nest
 ### File Structure
+1. Modules:
+
+   - Use plural nouns for module names.
+   - For file name use snake case e.g. `markdown_files.module.ts`
+   - For exported class name use single word with Pascal case e.g. `MarkdownFilesModule`
+
+2. Controllers:
+
+   - Use plural nouns for controller names.
+   - For file name use snake case e.g. `markdown_files.controller.ts`
+   - For exported class name use single word with Pascal case e.g. `MarkdownFilesController`
+
+3. Services:
+
+   - Use plural nouns for service names.
+   - For file name use snake case e.g. `markdown_files.service.ts`
+   - For exported class name use single word with Pascal case e.g. `MarkdownFilesService`
+
+
 ### Naming Conventions
 ### Formatting
 
