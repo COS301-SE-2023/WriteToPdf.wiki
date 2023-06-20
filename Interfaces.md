@@ -22,6 +22,14 @@ export interface IMarkdown {
  parent_folder : integer // the id of the parent folder of this file
 }
 ```
+
+### Path: 
+- Not have trailing slash  
+- Stops at the parent folder  
+- Root directory is the UserID, but it is not explicitly stated
+- Thus file in root directory will have empty path
+
+
 ## 3. Folder
 
 Used in the directory structure where the user saves their projects.
