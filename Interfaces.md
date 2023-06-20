@@ -65,6 +65,6 @@ export class AssetDTO {
  Image : string;
  DateCreated : Date;
  Size : number;
-ParentFolderID : string; 
+ ParentFolderID : string; 
 }
 ```
