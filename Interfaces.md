@@ -1,10 +1,12 @@
 ## 1. User 
 
 ```typescript
-export interface IUser {
- user_id : integer // unique generated user id
- email : string // the email/username belonging to this user
- password : string // the password belonging to this user
+export class UserDTO {
+ UserID : integer; // autonum
+ FirstName : string;  
+ LastName : string;  
+ Email : string;  
+ Password : string;  
 }
 ```
 
@@ -12,21 +14,23 @@ export interface IUser {
 Contains the markdown file as well as associated assets for the project.
 
 ```typescript
-export interface IMarkdown {
- markdown_id : integer // unique generated markdown id
- name : string // the name of the project
- last_modified : Timestamp // the timestamp of the most recent modification to this file  
- date_created : Timestamp // the timestamp of the creation of this file  
- size : number // the size in kilobytes of this project
- path : string // relative path to this file
- parent_folder : integer // the id of the parent folder of this file
+export class MarkdownDTO {
+ MarkdownID: string; // DateCreated concatenated to 32 character long random string
+ Name: string;
+ Content: string;
+ Path: string;
+ DateCreated: Date;
+ LastModified: Date;
+ Size: number;
+ ParentFolderID: string;
+ UserID: string;
 }
 ```
 
 ### Path: 
-- Not have trailing slash  
+- Does not include a trailing slash  
 - Stops at the parent folder  
-- Root directory is the UserID, but it is not explicitly stated
+- Root directory is the UserID, but it is not only inferred
 - Thus file in root directory will have empty path
 
 
@@ -34,26 +38,33 @@ export interface IMarkdown {
 
 Used in the directory structure where the user saves their projects.
 ```typescript
-export interface IFolder {
- folder_id : integer // unique generated folder id 
- name : string // the name of the folder
- last_modified : Timestamp // the timestamp of the most recent modification to this folder
- date_created : Timestamp // the timestamp of the creation of this file
- parent_folder : integer // the id of the parent folder of this folder
+export class FolderDTO {
+ FolderID: string; // DateCreated concatenated to 32 character long random string
+ DateCreated: Date;
+ LastModified: Date;
+ FolderName: string;
+ Path: string;
+ ParentFolderID: string;
+ UserID: string;
 }
 ```
+### Path: 
+- Does not include a trailing slash  
+- Stops at the parent folder  
+- Root directory is the UserID, but it is not only inferred
+- Thus folder in root directory will have empty path
 
 ## 4. Asset
-Item that can be added into the markdown file. Linked to a specific project (and/or folder?). 
+Item that can be added into the markdown file.  
 ```typescript
-export interface IAsset {
- asset_id : integer // unique generated asset id
- name : string // name of this asset
- image : string // (png/jpeg/mpeg) url of the raw, unconverted file uploaded by the user for later use in the document editor
- format : string // (notes/table/etc.) the type of element
- date_created : Timestamp // the date and time that this asset was uploaded to WriteToPdf
- cnv_element : string // the classified and converted asset in a form that can be used in the document editor
- size : integer // size of the asset in kB
- parent_folder : integer // the id of the parent folder of this asset
+export class AssetDTO {
+ AssetID : string; // DateCreated concatenated to 32 character long random string
+ Format : string; 
+ FileName : string;
+ ConvertedElement : string;
+ Image : string;
+ DateCreated : Date;
+ Size : number;
+ParentFolderID : string; 
 }
 ```
