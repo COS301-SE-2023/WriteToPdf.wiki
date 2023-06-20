@@ -1,11 +1,26 @@
 ## Introduction 
-Placeholder (something about having separate frontend, backend and infrastructure folders and they might not have exactly the same conventions)
+In our project we have separated the frontend, backend and infrastructure as code, which means that the conventions used in different scopes of the project differ. The standards followed in the appropriate scope are listed here.
 
 ## Repository structure
-Placeholder
+We have separated our backend, frontend and infrastructure as code to allow for better testability into the following folders:  
+``` 
+.
+|-- /frontend
+|-- /backend
+|-- /infrastructure
+```
+The `frontend` folder holds all the code related to the user-facing interface and the client-side functionality. This includes HTML, CSS, JavaScript, and any relevant assets.
+
+The `backend` folder contains the server-side code responsible for handling data processing, business logic, and integration with external services. This includes server-side programming languages, frameworks, and libraries.
+
+To address the need for infrastructure as code, the `infrastructure` folder houses all the necessary configurations and scripts for provisioning and managing the underlying infrastructure components. This allows for automated and reproducible deployment and scaling of the application.
+
+By structuring the repository in this manner, we maintain a clear separation of concerns, enabling efficient collaboration and ease of maintenance across different parts of the project.
 
 ## Git strategy 
-Placeholder
+The main branch is the live/deployed branch. Test branch is used to run all tests. A feature branch will be created for each feature being worked on ending in `_dev`.
+
+Merge feature branches into test, then merge test into main which gets deployed.
 
 ## Angular
 ### File Structure
