@@ -14,10 +14,6 @@ Our system is designed as a client - server architecture, with the frontend acti
 The client will communicate with the server via RESTful API calls which fall under the data flow style. This stateless method of communication reduces the load on the server and adds to the scalability of the application.  
 ![REST](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/46efa75d-caac-4c79-a1ca-bd58aab90f95)
 
-### Pipe - filter
-The pipe-filter pattern falls under the data-flow style, where the conversion of images to markdown will happen in different phases with different processing being performed on the data before it is passed on to the next module.  
-![Pipe filter](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/7f31694a-8748-45d7-83f8-9c8a1c448c70)
-
 ### Multi-tiered
 The system is separated into 4 layers: presentation layer, security layer, logic layer and data access layer. These layers impose structure on the system and force a separation of concerns between the different components of the system. The presentation layer will represent the client application, with the security layer acting as the middleman for all communication between the client and server. The server is split up into a logic layer which handles user requests and the data access layer which communicates with the database.  
 ![Multi tiered](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/edfcff30-578e-43cf-9b48-ea6b4c697e27)
