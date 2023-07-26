@@ -1,5 +1,12 @@
+<!-- Previous badges -->
+<!-- [![Issues][issues-shield]][issues-url]
+
+[![Stargazers][stars-shield]][stars-url] -->
+
 # WriteToPdf
 
+<!-- New badges -->
+<!--![Libraries.io dependency status for GitHub repo](https://img.shields.io/librariesio/github/COS301-SE-2023/WriteToPdf) -->
 [![codecov](https://codecov.io/gh/COS301-SE-2023/WriteToPdf/branch/main/graph/badge.svg?token=2CELOVRCM3)](https://codecov.io/gh/COS301-SE-2023/WriteToPdf)
 [![Build](https://github.com/COS301-SE-2023/WriteToPdf/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/COS301-SE-2023/WriteToPdf/actions/workflows/build.yml)
 [![Test Backend](https://github.com/COS301-SE-2023/WriteToPdf/actions/workflows/test-backend.yml/badge.svg?branch=main)](https://github.com/COS301-SE-2023/WriteToPdf/actions/workflows/test-backend.yml)
@@ -7,7 +14,11 @@
 [![CodeQL](https://github.com/COS301-SE-2023/WriteToPdf/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/COS301-SE-2023/WriteToPdf/actions/workflows/codeql-analysis.yml)  
 ![GitHub issues](https://img.shields.io/github/issues/COS301-SE-2023/WriteToPdf)
 [![Issues closed](https://img.shields.io/github/issues-closed/COS301-SE-2023/WriteToPdf?color=blue)](https://github.com/COS301-SE-2023/WriteToPdf/issues?q=is%3Aissue+is%3Aclosed)
-[![Commits](https://img.shields.io/github/commit-activity/w/COS301-SE-2023/WriteToPdf)](https://github.com/COS301-SE-2023/WriteToPdf/issues)
+<!-- [![Commits](https://img.shields.io/github/commit-activity/w/COS301-SE-2023/WriteToPdf)](https://github.com/COS301-SE-2023/WriteToPdf/issues) -->
+<!-- [![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=COS301-SE-2023_WriteToPdf&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=COS301-SE-2023_WriteToPdf) -->
+<!-- [![Requirements Status](https://requires.io/github/COS301-SE-2023/WriteToPdf/requirements.svg?branch=main)](https://requires.io/github/COS301-SE-2023/WriteToPdf/requirements/?branch=main) -->
+<!-- [![CodeQL](https://github.com/COS301-SE-2023/WriteToPdf/actions/workflows/codeql-analysis.yml/badge.svg?branch=main)](https://github.com/COS301-SE-2023/WriteToPdf/actions/workflows/codeql-analysis.yml) -->
+
 <div align="center"><img src="https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/c151ddb6-fc79-4366-87ea-f91a033dfe10" /></div>
 
 
@@ -17,16 +28,41 @@ WriteToPdf is a user-friendly ecosystem that enables the conversion of handwritt
 
 ## Demos
 - [Demo 1](https://drive.google.com/drive/folders/1D8awdHGBDuI7PGQYF_jtX9iGq_9PWY3x?usp=sharing)
-
+- [Demo 2](https://drive.google.com/drive/folders/1QVIrOEi5PJAhG8DMwNrwjIcF7Gocu8LK?usp=sharing)
+- [Demo 3](https://drive.google.com/drive/folders/1cW53_1X3Y5Wp2fSbiyTv9ax8rGFM-JwM?usp=sharing)
 
 ## Documentation
-<a href="https://docs.google.com/document/d/1eXRBaujvePMya_IDnRlOymDTWH2KdxSV1RGHm0_erwY/edit?usp=sharing">Software Requirement Specification</a><br/>
-[Member contributions](https://docs.google.com/document/d/14n7aEG_Lwh3dXSq6ltJ8XE_rzAREMGsH-3B-crGn2fM/edit?usp=sharing)
+### Software requirements specification
+- [SRS v1](https://docs.google.com/document/d/1eXRBaujvePMya_IDnRlOymDTWH2KdxSV1RGHm0_erwY/edit?usp=sharing)
+- [SRS v2](https://docs.google.com/document/d/196IHwe8rBytZlJOIvh8gGMJUIhs1joQ91NA5TIrqbV4/edit?usp=sharing)
+- [SRS v3](https://docs.google.com/document/d/1TKv0xJzYFy35HWXMa736Qu16aRPZn0SIqjJhXzTakWA/edit?usp=sharing)
+
+### Architecture
+- [Architecture v1](https://docs.google.com/document/d/1skoEPk1VvtO8P9fyWIVFyUuf0ssU1aI8G-wrYYNbeyg/edit?usp=sharing)
+- [Architecture v2](https://docs.google.com/document/d/1FTGkhilcBonjeJdZc6e2ykf3x_l8cgZlwjZvC8O_KZ8/edit?usp=sharing)
+
+### User Manual
+- [User manual v1](https://docs.google.com/document/d/1zUkgP6SMe9ti3cEWSjjO4yTOUCb1NZnV1_J4SeadA7A/edit?usp=sharing)
+- [User manual v2](https://docs.google.com/document/d/1zs5NqddSAby1zNL-tTCPOdJPDTYQJnAWIyChKixjNN4/edit?usp=sharing)
+
+### Technical installation document
+- [Technical insallation v1](https://docs.google.com/document/d/1HG9QVSEh2NsHbrRTlXPBjiq3keQMapmmiDbTFK07tNU/edit?usp=sharing)
+
+### Coding standards
+- [Coding standards](https://github.com/COS301-SE-2023/WriteToPdf/wiki/Coding-Standards)
+
+### Member contributions
+- [Member contributions](https://docs.google.com/document/d/14n7aEG_Lwh3dXSq6ltJ8XE_rzAREMGsH-3B-crGn2fM/edit?usp=sharing)
 
 ## Tech Stack
 
 <a href="https://angular.io">
     <img alt="Angular" src="https://img.shields.io/badge/angular-dd0031?style=for-the-badge&logo=angular&logoColor=white" />
+</a>
+
+
+<a href="https://primeng.org/">
+    <img alt="Angular" src="https://img.shields.io/badge/primeng-dd0031?style=for-the-badge&logo=primeng&logoColor=white" />
 </a>
 
 <a href="https://nestjs.com/">
@@ -37,20 +73,12 @@ WriteToPdf is a user-friendly ecosystem that enables the conversion of handwritt
   <img alt="AWS EC2" src="https://img.shields.io/badge/amazon%20ec2-dd700f?style=for-the-badge&logo=aws&logoColor=white" />
 </a>
 
-<a href="https://aws.amazon.com/dynamodb/">
-  <img alt="AWS DynamoDB" src="https://img.shields.io/badge/AWS%20DynamoDB-246cb2?style=for-the-badge&logo=aws&logoColor=white" />
+<a href="https://mariadb.org/">
+  <img alt="MARIADB" src="https://img.shields.io/badge/mariadb-142958?style=for-the-badge&logo=mariadb&logoColor=white" />
 </a>
 
 ## Organisation & Management
 We use <a href="https://github.com/COS301-SE-2023/WriteToPdf/issues">Github Issues</a> and <a href="https://github.com/COS301-SE-2023/WriteToPdf/projects?query=is%3Aopen">Github Projects</a> to organise our team, with different members being assigned to specific tasks to ensure effective use of each member’s time. 
-
-## Branching strategy
-The main branch is the live/deployed branch.
-Test branch is used to run all tests. These two branches are the stable branches.
-The codecov branch is used to merge completed features into and is the branch where tests get fixed before being pushed to the Test.
-Feature branches get created off of the Test branch and be called dev/feature_name. Once a feature is completed it gets merged into codecov.
-
-The flow of merging is: dev/feature -> codecov -> test -> main
 
 
 ## Repository Structure
@@ -74,7 +102,7 @@ By structuring the repository in this manner, we maintain a clear separation of 
 <details>
 <summary>Janco Spies - u21434159</summary>
 <br>
-<p>Project Leader, Tester</p>
+<p>Project Leader, Tester, Integration Engineer</p>
 <p>
 Janco has experience working as a tutor for the module Data Structures and Algorithms at the University of Pretoria, where he enjoys problem-solving and collaborating with others. Janco has excelled academically during his time at the university and has a strong background in statistics. He is skilled in several programming languages and frameworks, including Java, NodeJS, C++, Angular, and Python.
 </p>
@@ -94,7 +122,7 @@ Janco has experience working as a tutor for the module Data Structures and Algor
 <details>
 <summary>Jake Weatherhead - u04929552</summary>
 <br/>
-<p>Database Engineer, Integration Engineer</p>
+<p>Integration Engineer, Data Engineer</p>
 <p>
 Jake is a self-motivated and passionate individual who is highly enthusiastic about the practical applications of data science, machine learning and product design. He has experience as a tutor for the module Mathematical Modelling at the University of Pretoria where he tutors students in Pythonic data science. He has experience building, managing and integrating NoSQL databases, such as Google Cloud Firestore and MongoDB. He also has experience building APIs in PHP and Typescript through NestJS. Jake’s other relevant skills include Java, NodeJS, Angular, C++ and LaTeX.
 </p>
@@ -134,7 +162,7 @@ Dylan is a highly motivated individual with a solid academic background, finishi
 <details>
 <summary>Conrad Strasheim - u04483716</summary>
 <br/>
-<p>Business Analyst, Services Engineer</p>
+<p>Business Analyst, UI Engineer</p>
 <p>
 Conrad is an avid programmer, yogi and musician. He has experience in Python, R, MATLAB, C++, Java, Angular, React, Google Cloud and Docker. He has programmed an algorithmic music generator, whose music functions as accompaniment for musical improvisation, with Python as part of a master’s project collaboration at Tuks. His speciality is reading up on domain specific knowledge and implementing innovative solutions within that domain, as with the music application.
 </p>
@@ -171,3 +199,9 @@ Julian has experience with design patterns and data structures giving him a good
 </a>
  
 </details>
+
+<!-- Badge links & images -->
+[issues-shield]: https://img.shields.io/github/issues/COS301-SE-2023/WriteToPdf.svg?style=for-the-badge
+[issues-url]: https://github.com/COS301-SE-2023/WriteToPdf/issues
+[stars-shield]: https://img.shields.io/github/stars/COS301-SE-2023/WriteToPdf.svg?style=for-the-badge
+[stars-url]: ttps://github.com/COS301-SE-2023/WriteToPdf/stargazers
