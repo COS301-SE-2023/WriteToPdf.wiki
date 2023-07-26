@@ -18,9 +18,7 @@ To address the need for infrastructure as code, the `infrastructure` folder hous
 By structuring the repository in this manner, we maintain a clear separation of concerns, enabling efficient collaboration and ease of maintenance across different parts of the project.
 
 ## Git strategy 
-The main branch is the live/deployed branch. Test branch is used to run all tests. A feature branch will be created for each feature being worked on ending in `_dev`.
-
-Merge feature branches into test, then merge test into main which gets deployed.
+The branch `main` is the live/deployed branch. A feature branch will be created for each feature being worked on called `dev/feature`. After the feature has been completed, a branch called `integration/feature` may be created to merge the branch further up the tree if the feature brings about a major change that cannot easily be merged. Otherwise the feature is merged to the branch called `codecov` where the test coverage is measured to ensure that the new feature is properly tested. After that it gets merged into `test` where the tests are run in the deployed environment after which it gets merged into `main` and deployed.
 
 ## Angular
 ### File Structure
@@ -228,56 +226,87 @@ Merge feature branches into test, then merge test into main which gets deployed.
 ```
 |-- backend
     |-- src
+       |-- asset_manager
+          |-- dto
+             |-- retrieve_all.dto.ts
+          |-- asset_manager.service.ts
+          |-- asset_manager.service.spec.ts
+          |-- asset_manager.controller.ts
+          |-- asset_manager.controller.spec.ts
+          |-- asset_manager.module.ts
        |-- assets
-          |-- assets.module.ts
+          |-- dto
+             |-- asset.dto.ts
+          |-- entities
+             |-- asset.entity
           |-- assets.service.ts
-          |-- assets.controller.ts
-          |-- assets.spec.ts
+          |-- assets.service.spec.ts
        |-- auth
-          |-- auth.module.ts
+          |-- dto
+             |-- refresh_token.dto.ts
           |-- auth.service.ts
+          |-- auth.service.spec.ts
           |-- auth.controller.ts
-          |-- auth.spec.ts
+          |-- auth.controller.spec.ts
+          |-- auth.guard.ts
+          |-- auth.module.ts
        |-- conversion
-          |-- conversion.module.ts
           |-- conversion.service.ts
-          |-- conversion.controller.ts
-          |-- conversion.spec.ts
-       |-- edit
-          |-- edit.module.ts
-          |-- edit.service.ts
-          |-- edit.controller.ts
-          |-- edit.spec.ts
+          |-- conversion.service.spec.ts
        |-- file_manager
-          |-- file-manager.module.ts
-          |-- file-manager.service.ts
-          |-- file-manager.controller.ts
-          |-- file-manager.spec.ts
+          |-- dto
+             |-- directory_files.dto.ts
+             |-- directory_folders.dto.ts
+             |-- export.dto.ts
+          |-- file_manager.service.ts
+          |-- file_manager.service.spec.ts
+          |-- file_manager.controller.ts
+          |-- file_manager.controller.spec.ts
+          |-- file_manager.module.ts
        |-- folders
-          |-- folders.module.ts
+          |-- dto
+             |-- folder.dto.ts
+          |-- entities
+             |-- folder.entity
           |-- folders.service.ts
-          |-- folders.controller.ts
-          |-- folders.spec.ts
+          |-- folders.service.spec.ts
+          |-- folders.module.ts
+       |-- image_manager
+          |-- image_manager.service.ts
+          |-- image_manager.service.spec.ts
        |-- markdown_files
-          |-- markdown-files.module.ts
-          |-- markdown-files.service.ts
-          |-- markdown-files.controller.ts
-          |-- markdown-files.spec.ts
+          |-- dto
+             |-- markdown_file.dto.ts
+          |-- entities
+             |-- markdown_file.entity
+          |-- markdown_files.service.ts
+          |-- markdown_files.service.spec.ts
+          |-- markdown_files.module.ts
        |-- s3
-          |-- s3.module.ts
+          |-- dto
+             |-- file.dto.ts
           |-- s3.service.ts
-          |-- s3.controller.ts
-          |-- s3.spec.ts
+          |-- s3.service.spec.ts
+          |-- s3.module.ts
        |-- test-utils
-          |-- test-utils.module.ts
-          |-- test-utils.service.ts
-          |-- test-utils.controller.ts
-          |-- test-utils.spec.ts
+          |-- testingModule.ts
+       |-- text_manager
+          |-- text_manager.service.ts
+          |-- text_manager.service.spec.ts
+       |-- textract
+          |-- textract.service.ts
+          |-- textract.service.spec.ts
+          |-- textract.module.ts
        |-- users
-          |-- users.module.ts
+          |-- dto
+             |-- user.dto.ts
+          |-- entities
+             |-- user.entity.ts
           |-- users.service.ts
+          |-- users.service.spec.ts
           |-- users.controller.ts
-          |-- users.spec.ts
+          |-- users.controller.spec.ts
+          |-- users.module.ts
        |-- app.module.ts
        |-- main.ts
 ```
