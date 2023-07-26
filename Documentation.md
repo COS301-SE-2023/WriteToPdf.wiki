@@ -57,32 +57,32 @@ U1.5 User can adjust the contrast of their image
 ![Image processing subsystem](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/cf90d2a6-e944-46eb-836a-ffe3f214022c)
 
 ### S2 Document Editing Subsystem
-U2.1 User edits the text contents of a text document
-U2.2 User views assets related to the specific html project
-U2.3 User inserts assets into the text document 
-![S2 Document editing subsystem](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/77aa6554-70f4-49d2-95a5-c038e2d6b320)
+U2.1 User edits the text contents of a text document  
+U2.2 User views assets related to the specific html project  
+U2.3 User inserts assets into the text document  
+![S2 Document editing subsystem](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/77aa6554-70f4-49d2-95a5-c038e2d6b320)  
 
 ### S3 Document Management Subsystem
-U3.1 User can store the document on the system
-U3.2 User can retrieve stored documents on the system
-U3.3 User can create a new text document
-U3.4 User can delete a stored text document
-U3.5 User can share a text document
-U3.6 User can rename a text document
-U3.7 User can import a text document from their file system
-U3.8 User can download a text document to their file system
-U3.9 User can view all scanned assets
-U3.10 User can arrange files in a directory structure
-![S3 Document management subsystem](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/b759a317-1494-46a3-9cdc-ca142561f1f9)
+U3.1 User can store the document on the system  
+U3.2 User can retrieve stored documents on the system  
+U3.3 User can create a new text document  
+U3.4 User can delete a stored text document  
+U3.5 User can share a text document  
+U3.6 User can rename a text document  
+U3.7 User can import a text document from their file system  
+U3.8 User can download a text document to their file system  
+U3.9 User can view all scanned assets  
+U3.10 User can arrange files in a directory structure  
+![S3 Document management subsystem](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/b759a317-1494-46a3-9cdc-ca142561f1f9)  
 
 ### S4 Document Conversion Subsystem
-U4.1 User can export a text document to pdf
-U4.2 User can export a text document to txt
-U4.3 User can export a text document to docx
-U4.4 User can export a text document to html 
-U4.5 User can export a text document to md 
-U4.6 User can export a text document to jpg 
-![S4 Document conversion subsystem](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/6d3e6c87-182d-4d98-836c-f3553af58730)
+U4.1 User can export a text document to pdf  
+U4.2 User can export a text document to txt  
+U4.3 User can export a text document to docx  
+U4.4 User can export a text document to html   
+U4.5 User can export a text document to md   
+U4.6 User can export a text document to jpg   
+![S4 Document conversion subsystem](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/6d3e6c87-182d-4d98-836c-f3553af58730)  
 
 ## Domain model
 ![WriteToPdf Domain Model](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/b4bb5096-0a73-4d55-9654-f9ebc90fd440)
