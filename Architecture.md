@@ -4,26 +4,27 @@ The design strategy we will be following is generating test cases. This means th
 ## Strategies
 ### Component
 Our frontend is designed with a component based architecture, such that different components can be reused in different places to reduce repetition of code and improve the uniformity of the program. This ties into the structural style and the test driven architecture by having each component be testable in isolation.  
-![Component](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/9516d542-0476-417b-90d0-faea493e9880)
+![Component final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/17fca156-c4f2-4a12-a04c-ac4cd1aec39c)
 
 ### Client - server
 Our system is designed as a client - server architecture, with the frontend acting as a client that requests data from the server and the backend being the server providing content to multiple clients. This is done to separate the frontend and backend components and have the two function independently of each other which makes testing of a single component easier thanks to loose coupling.  
-![Client server](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/73434f78-4927-4274-a611-559899cd9318)
+![Client server final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/4a72f93d-adae-4192-ba7b-e3617bf68c82)
 
 ### REST
 The client will communicate with the server via RESTful API calls which fall under the data flow style. This stateless method of communication reduces the load on the server and adds to the scalability of the application.  
-![REST](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/46efa75d-caac-4c79-a1ca-bd58aab90f95)
+![REST final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/9fb3a31b-4890-44fb-9adf-a2adf5fae32c)
 
 ### Multi-tiered
 The system is separated into 4 layers: presentation layer, security layer, logic layer and data access layer. These layers impose structure on the system and force a separation of concerns between the different components of the system. The presentation layer will represent the client application, with the security layer acting as the middleman for all communication between the client and server. The server is split up into a logic layer which handles user requests and the data access layer which communicates with the database.  
-![Multi tiered](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/edfcff30-578e-43cf-9b48-ea6b4c697e27)
+![Multi tiered final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/6eb80067-048d-45ab-af52-3139e9350a6a)
+6b4c697e27)
 
 ### Model View Controller (MVC)
 The Angular framework used in the frontend already implements the MVC pattern and so it will be applied throughout the client application. The model in the pattern is implemented using services and data models to perform business logic. The view is represented by templates which provide a basic structure and can be updated dynamically. The controller is represented by the components in the frontend which manage user interactions and update the model and view.  
-![MVC](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/666d3eed-e1d7-4d57-a4b9-9c8240fb6d7b)
+![MVC final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/5ff82f68-773c-4e32-a393-fb14931e764e)
 
 ### Overall architecture
-![ArchitecturalDiagram](https://github.com/COS301-SE-2023/WriteToPdf/assets/91600480/7d6f8faf-98df-4caf-a3a5-fc00a16ee37a)
+![ArchitecturalDiagram final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/d77d9f1d-5a65-4089-8242-3c3909b5a495)
 
 ## Quality requirements
 
