@@ -2,10 +2,6 @@
 The design strategy we will be following is generating test cases. This means that we will be employing test driven development throughout the life cycle of our project. This is done to ensure that all components of the system are always working as intended.  
 
 ## Strategies
-### Component
-Our frontend is designed with a component based architecture, such that different components can be reused in different places to reduce repetition of code and improve the uniformity of the program. This ties into the structural style and the test driven architecture by having each component be testable in isolation.  
-![Component final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/17fca156-c4f2-4a12-a04c-ac4cd1aec39c)
-
 ### Client - server
 Our system is designed as a client - server architecture, with the frontend acting as a client that requests data from the server and the backend being the server providing content to multiple clients. This is done to separate the frontend and backend components and have the two function independently of each other which makes testing of a single component easier thanks to loose coupling.  
 ![Client server final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/4a72f93d-adae-4192-ba7b-e3617bf68c82)
