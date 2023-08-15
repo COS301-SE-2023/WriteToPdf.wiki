@@ -3,7 +3,7 @@ The design strategy we will be following is generating test cases. This means th
 
 ## Strategies
 ### Client - server
-Our system is designed as a client - server architecture, with the frontend acting as a client that requests data from the server and the backend being the server providing content to multiple clients. This is done to separate the frontend and backend components and have the two function independently of each other which makes testing of a single component easier thanks to loose coupling.  
+In our application, we've adopted a client-server architectural strategy where our backend operates as the client, interacting with the AWS Textract service, which functions as the server. This design is a modern and scalable approach to building applications, promoting separation of concerns by delineating between data management tasks (handled by AWS Textract) and business logic or computational operations (managed by our backend). By leveraging AWS Textract, we harness the power and sophistication of cloud-based optical character recognition (OCR) and text extraction, ensuring high accuracy and efficiency. This delegation of specialised tasks to Textract allows our backend to remain lightweight, focused, and nimble, improving maintainability and scalability. Furthermore, by tapping into AWS's established infrastructure, we achieve higher reliability and uptime, while also benefiting from their continuous enhancements and updates to the Textract service.
 ![Client server final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/4a72f93d-adae-4192-ba7b-e3617bf68c82)
 
 ### REST
@@ -11,12 +11,21 @@ The client will communicate with the server via RESTful API calls which fall und
 ![REST final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/9fb3a31b-4890-44fb-9adf-a2adf5fae32c)
 
 ### Multi-tiered
-The system is separated into 4 layers: presentation layer, security layer, logic layer and data access layer. These layers impose structure on the system and force a separation of concerns between the different components of the system. The presentation layer will represent the client application, with the security layer acting as the middleman for all communication between the client and server. The server is split up into a logic layer which handles user requests and the data access layer which communicates with the database.  
+The system is separated into 3 layers: a presentation layer, a logic layer and a data access layer. These layers impose, both, a physical and logical structure on the system and enforce a separation of concerns between the various components of the system.
+The presentation layer represents the client application: browser-side software that submits and receives requests on behalf of a user of the system.
+The logic layer comprises the REST API, which routes requests from the presentation layer to the appropriate backend service/s, and the backend services that fulfil requests received from the REST API through interactions with external services, e.g. AWS S3.
+Finally, the data access layer comprises a lightweight relational data store and a large object data storage entity that warehouses data too large to be stored in the relational database.  
 ![Multi tiered final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/6eb80067-048d-45ab-af52-3139e9350a6a)
-6b4c697e27)
 
 ### Model View Controller (MVC)
-The Angular framework used in the frontend already implements the MVC pattern and so it will be applied throughout the client application. The model in the pattern is implemented using services and data models to perform business logic. The view is represented by templates which provide a basic structure and can be updated dynamically. The controller is represented by the components in the frontend which manage user interactions and update the model and view.  
+The MVC architecture is used in conjunction with the multi-tiered architecture as part of the logic and presentation layer. 
+Within the presentation layer two facets of MVC are present, namely controller and view. The controller in this instance is the frontend services, which on a low level is made up of the typescript code which enables the user to control and manipulate the frontend UI. Then, the view in the MVC pattern is the frontend UI, which presents the end product of the angular code to the user. 
+Lastly, the model part of the architecture, which is present in the logic layer in our instance, is represented as the backend services. In our case the model receives certain input parameters from the user, computes them and returns the appropriate output to the user. A typical sequence of events for retrieving a file is as follows:  
+1. The user interacts with the UI (view) and requests a file to be loaded
+2. The user’s input is passed to the frontend services (controller) which in turns passes the request to the backend
+3. The backend (model) in turn supplies the frontend services with the appropriate file contents
+4. The frontend services pass the file contents to the relevant UI components
+5. And the file is then available to view on the UI.  
 ![MVC final](https://github.com/COS301-SE-2023/WriteToPdf/assets/104741835/5ff82f68-773c-4e32-a393-fb14931e764e)
 
 ### Overall architecture
