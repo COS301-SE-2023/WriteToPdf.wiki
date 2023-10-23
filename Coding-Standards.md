@@ -226,87 +226,15 @@ The branch `main` is the live/deployed branch. A feature branch will be created 
 ```
 |-- backend
     |-- src
-       |-- asset_manager
-          |-- dto
-             |-- retrieve_all.dto.ts
-          |-- asset_manager.service.ts
-          |-- asset_manager.service.spec.ts
-          |-- asset_manager.controller.ts
-          |-- asset_manager.controller.spec.ts
-          |-- asset_manager.module.ts
-       |-- assets
+       |-- asset
           |-- dto
              |-- asset.dto.ts
           |-- entities
-             |-- asset.entity
-          |-- assets.service.ts
-          |-- assets.service.spec.ts
-       |-- auth
-          |-- dto
-             |-- refresh_token.dto.ts
-          |-- auth.service.ts
-          |-- auth.service.spec.ts
-          |-- auth.controller.ts
-          |-- auth.controller.spec.ts
-          |-- auth.guard.ts
-          |-- auth.module.ts
-       |-- conversion
-          |-- conversion.service.ts
-          |-- conversion.service.spec.ts
-       |-- file_manager
-          |-- dto
-             |-- directory_files.dto.ts
-             |-- directory_folders.dto.ts
-             |-- export.dto.ts
-          |-- file_manager.service.ts
-          |-- file_manager.service.spec.ts
-          |-- file_manager.controller.ts
-          |-- file_manager.controller.spec.ts
-          |-- file_manager.module.ts
-       |-- folders
-          |-- dto
-             |-- folder.dto.ts
-          |-- entities
-             |-- folder.entity
-          |-- folders.service.ts
-          |-- folders.service.spec.ts
-          |-- folders.module.ts
-       |-- image_manager
-          |-- image_manager.service.ts
-          |-- image_manager.service.spec.ts
-       |-- markdown_files
-          |-- dto
-             |-- markdown_file.dto.ts
-          |-- entities
-             |-- markdown_file.entity
-          |-- markdown_files.service.ts
-          |-- markdown_files.service.spec.ts
-          |-- markdown_files.module.ts
-       |-- s3
-          |-- dto
-             |-- file.dto.ts
-          |-- s3.service.ts
-          |-- s3.service.spec.ts
-          |-- s3.module.ts
-       |-- test-utils
-          |-- testingModule.ts
-       |-- text_manager
-          |-- text_manager.service.ts
-          |-- text_manager.service.spec.ts
-       |-- textract
-          |-- textract.service.ts
-          |-- textract.service.spec.ts
-          |-- textract.module.ts
-       |-- users
-          |-- dto
-             |-- user.dto.ts
-          |-- entities
-             |-- user.entity.ts
-          |-- users.service.ts
-          |-- users.service.spec.ts
-          |-- users.controller.ts
-          |-- users.controller.spec.ts
-          |-- users.module.ts
+             |-- asset.entity.ts
+          |-- asset.service.ts
+          |-- asset.service.spec.ts
+          |-- asset.controller.ts
+          |-- asset.controller.spec.ts
        |-- app.module.ts
        |-- main.ts
 ```
