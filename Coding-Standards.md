@@ -226,15 +226,15 @@ The branch `main` is the live/deployed branch. A feature branch will be created 
 ```
 |-- backend
     |-- src
-       |-- asset
+       |-- component
           |-- dto
-             |-- asset.dto.ts
+             |-- component.dto.ts
           |-- entities
-             |-- asset.entity.ts
-          |-- asset.service.ts
-          |-- asset.service.spec.ts
-          |-- asset.controller.ts
-          |-- asset.controller.spec.ts
+             |-- component.entity.ts
+          |-- component.service.ts
+          |-- component.service.spec.ts
+          |-- component.controller.ts
+          |-- component.controller.spec.ts
        |-- app.module.ts
        |-- main.ts
 ```
